@@ -1,0 +1,22 @@
+{
+    "git.repositoryScanMaxDepth": -1,
+    "git.ignoredRepositories": [
+        // "/home/parsa/Documents/cc-sim/ns-3"
+    ],
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "search.exclude": {
+        "**/build/**": true,
+    },
+    "files.associations": {
+        "wscript": "python"
+    },
+    "cSpell.words": [
+        "Cottoncandy",
+        "felm",
+        "lorawan",
+        "rssi"
+    ],
+    "task.autoDetect": "off",
+    "terminal.integrated.scrollback": 100000,
+    "latex-workshop.latex.autoBuild.run": "never"
+}
